@@ -52,7 +52,7 @@ window.BB_CATALOG = {
     }
   ],
   "products":[ {
-      "id": "Jalpa_Brown",
+      "id": ""jalpa-brown",
       "name": "Brown Jalpa Embroidered Straight Kurta Set",
       "category": "kurtis",
       "price": 1999,
