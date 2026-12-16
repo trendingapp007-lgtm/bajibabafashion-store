@@ -51,7 +51,33 @@ window.BB_CATALOG = {
       "image": "img/c1.jpg"
     }
   ],
-  "products": [
+  "products":[ {
+      "id": "Jalpa_Brown",
+      "name": "Brown Jalpa Embroidered Straight Kurta Set",
+      "category": "kurtis",
+      "price": 1999,
+      "salePrice": 971,
+      "description": "Elegant brown straight kurta set featuring intricate neckline embroidery, matching pants, and a woven dupatta with metallic borders.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOutSizes": [],
+      "images": [
+        "img/jalpa-brown-1.jpg",
+        "img/jalpa-brown-2.jpg",
+        "img/jalpa-brown-3.jpg"
+      ],
+      "fabric": "Silk Blend",
+      "care": "Dry clean or gentle hand wash",
+      "isNew": true,
+      "popular": true,
+      "inStock": true
+    },
+               
     {
       "id": "k1",
       "name": "Rosewood Block Print Kurti",
