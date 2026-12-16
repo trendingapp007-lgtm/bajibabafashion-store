@@ -16,10 +16,10 @@ window.BB_CONFIG = {
   orderGreeting: "Hello {brand}! I would like to place an order.",   // first line of every order message
 
   /* ---------- CONTACT DETAILS (shown on the Contact screen when filled in) ---------- */
-  phone: "",
-  email: "",
-  address: "",
-  hours: "",                           // e.g. "Mon-Sat, 10 am - 7 pm"
+  phone: "+91 90329 32964",
+  email: "support@bajibabafashion.online",
+  address: "Khammam, Telangana",
+  hours: "Mon - Sat: 10:00 AM - 8:00 PM",                           // e.g. "Mon-Sat, 10 am - 7 pm"
 
   /* ---------- DELIVERY ----------
      deliveryFee: null  -> delivery charges are confirmed with the customer on WhatsApp (default)
