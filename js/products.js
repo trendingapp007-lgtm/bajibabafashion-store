@@ -103,7 +103,7 @@ window.BB_CATALOG = {
       "popular": true,
       "inStock": true
     },
-    
+    {
       "id": "pratika-white",
       "name": "Pratika White & Blue Floral Printed Short Kurti Palazzo Set",
       "category": "kurtis",
