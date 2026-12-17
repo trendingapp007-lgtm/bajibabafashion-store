@@ -51,7 +51,61 @@ window.BB_CATALOG = {
       "image": "img/c1.jpg"
     }
   ],
-  "products":[ {    
+  "products":[ {       
+      "id": "anika-blue",
+      "name": "Anika Royal Blue Embroidered Kurta Pant Set with Scalloped Dupatta",
+      "category": "kurtis",
+      "price": 2000,
+      "salePrice": 970,
+      "description": "Stunning royal blue straight kurta set featuring gold zari neckline and sleeve embroidery, matching pants, and a scalloped-border dupatta.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOutSizes": [],
+      "images": [
+        "img/anika-blue-1.jpg",
+        "img/anika-blue-2.jpg",
+        "img/anika-blue-3.jpg",
+        "img/anika-blue-4.jpg"
+      ],
+      "fabric": "Silk Blend",
+      "care": "Dry clean or gentle hand wash",
+      "isNew": true,
+      "popular": true,
+      "inStock": true
+    },
+    {
+      "id": "anika-olive",
+      "name": "Anika Olive Green Embroidered Kurta Pant Set with Scalloped Dupatta",
+      "category": "kurtis",
+      "price": 2000,
+      "salePrice": 970,
+      "description": "Festive olive-mehendi green kurta set adorned with intricate gold embroidery on the neckline and cuffs, paired with matching pants and scalloped dupatta.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOutSizes": [],
+      "images": [
+        "img/anika-olive-1.jpg",
+        "img/anika-olive-2.jpg",
+        "img/anika-olive-3.jpg",
+        "img/anika-olive-4.jpg"
+      ],
+      "fabric": "Silk Blend",
+      "care": "Dry clean or gentle hand wash",
+      "isNew": true,
+      "popular": true,
+      "inStock": true
+    },
+    
       "id": "jalpa-blue",
       "name": "Navy Blue Jalpa Embroidered Straight Kurta Set with Dupatta",
       "category": "kurtis",
