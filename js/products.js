@@ -51,7 +51,60 @@ window.BB_CATALOG = {
       "image": "img/c1.jpg"
     }
   ],
-  "products":[ {
+  "products":[ {    {
+      "id": "chitrika-blue",
+      "name": "Chitrika Blue Embroidered Kurta Pant Set with Dupatta",
+      "category": "kurtis",
+      "price": 2000,
+      "salePrice": 970,
+      "description": "Elegant navy blue embroidered kurta set with matching pants and a lightweight dupatta featuring delicate floral motifs.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOutSizes": [],
+      "images": [
+        "img/chitrika-blue-1.jpg",
+        "img/chitrika-blue-2.jpg",
+        "img/chitrika-blue-3.jpg"
+      ],
+      "fabric": "Silk Blend",
+      "care": "Dry clean or gentle hand wash",
+      "isNew": true,
+      "popular": true,
+      "inStock": true
+    },
+    {
+      "id": "chitrika-red",
+      "name": "Chitrika Red Embroidered Kurta Pant Set with Dupatta",
+      "category": "kurtis",
+      "price": 2000,
+      "salePrice": 970,
+      "description": "Rich red embroidered kurta set with matching pants and a sheer dupatta accented with floral embroidery.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOutSizes": [],
+      "images": [
+        "img/chitrika-red-1.jpg",
+        "img/chitrika-red-2.jpg",
+        "img/chitrika-red-3.jpg",
+        "img/chitrika-red-4.jpg"
+      ],
+      "fabric": "Silk Blend",
+      "care": "Dry clean or gentle hand wash",
+      "isNew": true,
+      "popular": true,
+      "inStock": true
+    },
+    { 
       "id": "jalpa-brown",
       "name": "Brown Jalpa Embroidered Straight Kurta Set",
       "category": "kurtis",
