@@ -51,7 +51,7 @@ window.BB_CATALOG = {
       "image": "img/c1.jpg"
     }
   ],
-  "products":[ {    {
+  "products":[ {    
       "id": "chitrika-blue",
       "name": "Chitrika Blue Embroidered Kurta Pant Set with Dupatta",
       "category": "kurtis",
