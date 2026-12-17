@@ -101,7 +101,7 @@ window.BB_CATALOG = {
       "popular": true,
       "inStock": true
     },
-    
+    {
       "id": "satyavati-yellow",
       "name": "Satyavati Yellow Pure Cotton Sleeveless Kurta Palazzo Co-ord Set",
       "category": "coords",
