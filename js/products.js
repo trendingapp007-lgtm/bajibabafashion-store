@@ -51,7 +51,57 @@ window.BB_CATALOG = {
       "image": "img/c1.jpg"
     }
   ],
-  "products":[ {
+  "products":[ {    
+      "id": "jalpa-blue",
+      "name": "Navy Blue Jalpa Embroidered Straight Kurta Set with Dupatta",
+      "category": "kurtis",
+      "price": 2000,
+      "salePrice": 970,
+      "description": "Elegant navy blue straight kurta set featuring intricate silver floral neckline embroidery, matching pants, and a woven dupatta with metallic borders.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOutSizes": [],
+      "images": [
+        "img/jalpa-blue-1.jpg",
+        "img/jalpa-blue-2.jpg",
+        "img/jalpa-blue-3.jpg"
+      ],
+      "fabric": "Silk Blend",
+      "care": "Dry clean or gentle hand wash",
+      "isNew": true,
+      "popular": true,
+      "inStock": true
+    },
+    {
+      "id": "aanya-green",
+      "name": "Aanya Green Floral Printed Anarkali Kurti Pant Set with Dupatta",
+      "category": "kurtis",
+      "price": 998,
+      "salePrice": 920,
+      "description": "Graceful dark green floral printed Anarkali kurta paired with matching pants and a coordinated bordered dupatta.",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOutSizes": [],
+      "images": [
+        "img/aanya-green-1.jpg",
+        "img/aanya-green-2.jpg"
+      ],
+      "fabric": "Cotton Blend",
+      "care": "Gentle machine or hand wash",
+      "isNew": true,
+      "popular": true,
+      "inStock": true
+    },
+    
       "id": "satyavati-yellow",
       "name": "Satyavati Yellow Pure Cotton Sleeveless Kurta Palazzo Co-ord Set",
       "category": "coords",
