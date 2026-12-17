@@ -158,7 +158,7 @@ window.BB_CATALOG = {
       "popular": true,
       "inStock": true
     },
-    
+    {
       "id": "chitrika-blue",
       "name": "Chitrika Blue Embroidered Kurta Pant Set with Dupatta",
       "category": "kurtis",
