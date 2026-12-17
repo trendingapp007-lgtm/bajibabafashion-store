@@ -52,6 +52,58 @@ window.BB_CATALOG = {
     }
   ],
   "products":[ {
+      "id": "satyavati-yellow",
+      "name": "Satyavati Yellow Pure Cotton Sleeveless Kurta Palazzo Co-ord Set",
+      "category": "coords",
+      "price": 799,
+      "salePrice": 699,
+      "description": "Breathable pure cotton sleeveless floral printed kurta paired with matching palazzo pants for effortless daily and office wear.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOutSizes": [],
+      "images": [
+        "img/satyavati-yellow-1.jpg",
+        "img/satyavati-yellow-2.jpg",
+        "img/satyavati-yellow-3.jpg"
+      ],
+      "fabric": "Pure Cotton",
+      "care": "Gentle machine or hand wash",
+      "isNew": true,
+      "popular": true,
+      "inStock": true
+    },
+    {
+      "id": "hansini-green",
+      "name": "Hansini Green Pure Cotton Sleeveless Kurta Palazzo Co-ord Set",
+      "category": "coords",
+      "price": 799,
+      "salePrice": 675,
+      "description": "Pure cotton dark green sleeveless floral block-printed kurta paired with matching palazzo pants for all-day comfort.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOutSizes": [],
+      "images": [
+        "img/hansini-green-1.jpg",
+        "img/hansini-green-2.jpg",
+        "img/hansini-green-3.jpg"
+      ],
+      "fabric": "Pure Cotton",
+      "care": "Gentle machine or hand wash",
+      "isNew": true,
+      "popular": true,
+      "inStock": true
+    },
+    
       "id": "pratika-white",
       "name": "Pratika White & Blue Floral Printed Short Kurti Palazzo Set",
       "category": "kurtis",
