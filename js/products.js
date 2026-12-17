@@ -105,7 +105,7 @@ window.BB_CATALOG = {
       "popular": true,
       "inStock": true
     },
-    
+    {
       "id": "jalpa-blue",
       "name": "Navy Blue Jalpa Embroidered Straight Kurta Set with Dupatta",
       "category": "kurtis",
