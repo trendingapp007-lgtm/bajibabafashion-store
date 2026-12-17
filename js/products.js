@@ -51,7 +51,114 @@ window.BB_CATALOG = {
       "image": "img/c1.jpg"
     }
   ],
-  "products":[ {    
+  "products":[ {
+      "id": "pratika-white",
+      "name": "Pratika White & Blue Floral Printed Short Kurti Palazzo Set",
+      "category": "kurtis",
+      "price": 1999,
+      "salePrice": 920,
+      "description": "Elegant cream-white short kurti with blue floral print, matching printed palazzo pants, and a bordered dupatta.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOutSizes": [],
+      "images": [
+        "img/pratika-white-1.jpg",
+        "img/pratika-white-2.jpg",
+        "img/pratika-white-3.jpg",
+        "img/pratika-white-4.jpg",
+        "img/pratika-white-5.jpg"
+      ],
+      "fabric": "Cotton Blend",
+      "care": "Gentle machine or hand wash",
+      "isNew": true,
+      "popular": true,
+      "inStock": true
+    },
+    {
+      "id": "pratika-pink",
+      "name": "Pratika Cream & Pink Floral Printed Short Kurti Palazzo Set",
+      "category": "kurtis",
+      "price": 1999,
+      "salePrice": 920,
+      "description": "Stylish cream short kurti featuring pink floral block prints, matching palazzo pants, and a coordinating dupatta.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOutSizes": [],
+      "images": [
+        "img/pratika-pink-1.jpg",
+        "img/pratika-pink-2.jpg",
+        "img/pratika-pink-3.jpg"
+      ],
+      "fabric": "Cotton Blend",
+      "care": "Gentle machine or hand wash",
+      "isNew": true,
+      "popular": true,
+      "inStock": true
+    },
+    
+    {"id": "chitrika-blue",
+      "name": "Chitrika Blue Embroidered Kurta Pant Set with Dupatta",
+      "category": "kurtis",
+      "price": 2000,
+      "salePrice": 970,
+      "description": "Elegant navy blue embroidered kurta set with matching pants and a lightweight dupatta featuring delicate floral motifs.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOutSizes": [],
+      "images": [
+        "img/chitrika-blue-1.jpg",
+        "img/chitrika-blue-2.jpg",
+        "img/chitrika-blue-3.jpg"
+      ],
+      "fabric": "Silk Blend",
+      "care": "Dry clean or gentle hand wash",
+      "isNew": true,
+      "popular": true,
+      "inStock": true
+    },
+    {
+      "id": "chitrika-red",
+      "name": "Chitrika Red Embroidered Kurta Pant Set with Dupatta",
+      "category": "kurtis",
+      "price": 2000,
+      "salePrice": 970,
+      "description": "Rich red embroidered kurta set with matching pants and a sheer dupatta accented with floral embroidery.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "soldOutSizes": [],
+      "images": [
+        "img/chitrika-red-1.jpg",
+        "img/chitrika-red-2.jpg",
+        "img/chitrika-red-3.jpg",
+        "img/chitrika-red-4.jpg"
+      ],
+      "fabric": "Silk Blend",
+      "care": "Dry clean or gentle hand wash",
+      "isNew": true,
+      "popular": true,
+      "inStock": true
+    },
+    
       "id": "chitrika-blue",
       "name": "Chitrika Blue Embroidered Kurta Pant Set with Dupatta",
       "category": "kurtis",
